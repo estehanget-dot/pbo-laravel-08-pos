@@ -88,4 +88,4 @@ php vendor/phpunit/phpunit/phpunit
 ```
 
 ## Video Demonstrasi
-Tambahkan tautan video YouTube setelah rekaman demo selesai: `[Link YouTube]`.
+Tambahkan tautan video YouTube setelah rekaman demo selesai: `[[Link YouTube](https://youtu.be/rP1V8N3V9BQ?is=_b1asrAZGSEeYwB2)]`.
