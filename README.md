@@ -15,7 +15,10 @@ Aplikasi Point of Sale (**pbo-laravel-08-pos**) untuk mengelola produk, kategori
 - PHPUnit 12
 
 ## Standar Fitur Website
-1. **Autentikasi**: Login (`remember me`) dan Logout dengan proteksi session & middleware `auth`/`guest`.
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-17 at 18 57 15" src="https://github.com/user-attachments/assets/b0987b41-53b2-43b4-ad5c-ae9c7a2b015a" />
+
+1. **Autentikasi**: Login (`remember me`) dan Logout dengan proteksi session & middleware `auth`/`guest`.<img width="1600" height="900" alt="WhatsApp Image 2026-12-17 at 18 57 15 (7)" src="https://github.com/user-attachments/assets/d8e42e63-36e2-4210-8ca6-e8efdf454502" />
+
 2. **Hak Akses (2 Role)**:
    - **Admin** (`admin`): Akses penuh termasuk CRUD Produk, Kategori, Promo, Pengguna, hapus Member, dan Laporan seluruh kasir + ekspor CSV.
    - **User / Kasir** (`user`): Akses Dashboard, Kasir/POS, Riwayat Transaksi miliknya, Katalog Produk (read-only), manajemen Member (tanpa hapus), dan Laporan transaksi miliknya.
