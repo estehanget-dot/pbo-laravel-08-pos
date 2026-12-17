@@ -3,8 +3,8 @@
 Aplikasi Point of Sale (**pbo-laravel-08-pos**) untuk mengelola produk, kategori, member loyalitas, kode promo, transaksi kasir, pembayaran, struk, dan laporan penjualan. Project ini disusun untuk memenuhi standar minimal website dan 14 materi konsep Pemrograman Berorientasi Objek (PBO).
 
 ## Identitas Mahasiswa
-- Nama: [Isi nama mahasiswa]
-- NPM: [Isi NPM]
+- Nama: [kalista virgia]
+- NPM: [2025606601008]
 - Kelas: PBO-A
 
 ## Teknologi
