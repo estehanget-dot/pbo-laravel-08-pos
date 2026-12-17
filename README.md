@@ -17,13 +17,14 @@ Aplikasi Point of Sale (**pbo-laravel-08-pos**) untuk mengelola produk, kategori
 ## Standar Fitur Website
 <img width="1600" height="899" alt="WhatsApp Image 2026-12-17 at 18 57 15" src="https://github.com/user-attachments/assets/b0987b41-53b2-43b4-ad5c-ae9c7a2b015a" />
 
-1. **Autentikasi**: Login (`remember me`) dan Logout dengan proteksi session & middleware `auth`/`guest`.<img width="1600" height="900" alt="WhatsApp Image 2026-12-17 at 18 57 15 (7)" src="https://github.com/user-attachments/assets/d8e42e63-36e2-4210-8ca6-e8efdf454502" />
+1. **Autentikasi**: Login (`remember me`) dan Logout dengan proteksi session & middleware `auth`/`guest`.<img width="1600" height="900" alt="WhatsApp Image 2026-12-17 at 18 57 15 (1)" src="https://github.com/user-attachments/assets/36bbb8d4-50e8-40ab-83f1-56338fd89cc9" />
 
 2. **Hak Akses (2 Role)**:
    - **Admin** (`admin`): Akses penuh termasuk CRUD Produk, Kategori, Promo, Pengguna, hapus Member, dan Laporan seluruh kasir + ekspor CSV.
    - **User / Kasir** (`user`): Akses Dashboard, Kasir/POS, Riwayat Transaksi miliknya, Katalog Produk (read-only), manajemen Member (tanpa hapus), dan Laporan transaksi miliknya.
    - Ditegakkan melalui `RoleMiddleware` (`role:admin`) di `routes/web.php` dan pembatasan akses pada controller & tampilan.
-3. **Dashboard**: Ringkasan omzet & diskon hari ini, jumlah transaksi, total produk, member & promo aktif, grafik tren 7 hari, peringatan stok menipis (`<= 5`), dan transaksi terbaru.
+3. **Dashboard**: Ringkasan omzet & diskon hari ini, jumlah transaksi, total produk, member & promo aktif, grafik tren 7 hari, peringatan stok menipis (`<= 5`), dan transaksi terbaru.<img width="1600" height="900" alt="WhatsApp Image 2026-12-17 at 18 57 16" src="https://github.com/user-attachments/assets/bd447e35-6826-4ec6-8b15-0ca8b5aab17e" />
+
 4. **Operasi CRUD Lengkap (5 Entitas Utama)**:
    - Produk (`ProductController`)
    - Kategori (`CategoryController`)
