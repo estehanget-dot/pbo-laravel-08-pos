@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Lindungi file sensitif agar tidak pernah bisa diakses langsung via web
+    RewriteRule ^(\.env|\.git|composer\.(json|lock)|phpunit\.xml|artisan|storage|vendor|database|tests|app|bootstrap|config|resources|routes) - [F,L,NC]
+
+    # Arahkan seluruh request ke folder public/ saat dijalankan lewat Apache XAMPP
+    RewriteRule ^$ public/index.php [L]
+    RewriteRule ^((?!public/).*)$ public/$1 [L,NC]
+</IfModule>

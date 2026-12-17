@@ -1,0 +1,9 @@
+<?php
+use Illuminate\Database\Migrations\Migration; use Illuminate\Database\Schema\Blueprint; use Illuminate\Support\Facades\Schema;
+return new class extends Migration { public function up():void {
+Schema::create('categories',function(Blueprint $t){$t->id();$t->string('name')->unique();$t->text('description')->nullable();$t->timestamps();});
+Schema::create('products',function(Blueprint $t){$t->id();$t->foreignId('category_id')->constrained()->cascadeOnDelete();$t->string('sku')->unique();$t->string('name');$t->text('description')->nullable();$t->decimal('price',12,2);$t->unsignedInteger('stock')->default(0);$t->boolean('is_active')->default(true);$t->timestamps();});
+Schema::create('members',function(Blueprint $t){$t->id();$t->string('name');$t->string('phone')->unique();$t->string('email')->nullable();$t->unsignedInteger('points')->default(0);$t->timestamps();});
+Schema::create('sales',function(Blueprint $t){$t->id();$t->string('invoice')->unique();$t->foreignId('user_id')->constrained()->restrictOnDelete();$t->foreignId('member_id')->nullable()->constrained()->nullOnDelete();$t->decimal('subtotal',12,2);$t->decimal('discount',12,2)->default(0);$t->decimal('total',12,2);$t->string('payment_method');$t->decimal('paid_amount',12,2);$t->decimal('change_amount',12,2)->default(0);$t->timestamps();});
+Schema::create('sale_items',function(Blueprint $t){$t->id();$t->foreignId('sale_id')->constrained()->cascadeOnDelete();$t->foreignId('product_id')->constrained()->restrictOnDelete();$t->unsignedInteger('quantity');$t->decimal('price',12,2);$t->decimal('subtotal',12,2);$t->timestamps();});
+} public function down():void{Schema::dropIfExists('sale_items');Schema::dropIfExists('sales');Schema::dropIfExists('members');Schema::dropIfExists('products');Schema::dropIfExists('categories');}};
